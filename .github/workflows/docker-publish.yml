@@ -38,4 +38,4 @@ jobs:
         with:
           context: banquito-tariff-service
           push: true
-          tags: ghcr.io/banco-banquito/tariff-service:latest
+          tags: ghcr.io/banquito-interbancario/tariff-service:latest
